@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Beljo Corporation - Projects</title>
+  <title>Sunshine Electrical - Projects</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -85,7 +85,7 @@
       <a href="index.html" class="logo d-flex align-items-center">
         <!-- Uncomment the line below if you also wish to use an image logo -->
         <img src="assets/img/logo-1.png" alt=""> 
-        <h1>Beljo Corporation<span>.</span>lbr</h1>
+        <h1>Sunshine Electrical</h1>
       </a>
 
       <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
@@ -130,7 +130,7 @@
   <main id="main">
 
     <!-- ======= Breadcrumbs ======= -->
-    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('assets/img/breadcrumbs-bg.jpg');">
+    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('assets/img/About.jpeg');">
       <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
 
         <h2>Projects</h2>
@@ -397,17 +397,16 @@
 
           <div class="col-lg-4 col-md-6">
             <div class="footer-info">
-              <h3>Beljo Corporation</h3>
+              <h3>Sunshine Electrical</h3>
               <p>
-                Montserrado, Paynesville city <br>
-                72nd Boulevard, Victoria Plaza<br><br>
-                <strong>Phone:</strong> +231 886206030<br>
-                <strong>Email:</strong> info@beljocorp.lbr.com<br>
+                Lower Johnsonville, Montserrado County, Liberia 
+                <strong>Phone:</strong> +231774292286<br>
+                <strong>Email:</strong> sunshineelectricalcompamy1@gmail.com<br>
               </p>
               <div class="social-links d-flex mt-3">
                 <!--a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-twitter"></i></a-->
-                <a href="https://www.facebook.com/profile.php?id=61586107895078" class="d-flex align-items-center justify-content-center"><i class="bi bi-facebook"></i></a>
-                <a href="https://www.instagram.com/beljo_corporation?igsh=c3NpZ2swZXBxN2Y4&utm_source=qr" class="d-flex align-items-center justify-content-center"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100085193465851" class="d-flex align-items-center justify-content-center"><i class="bi bi-facebook"></i></a>
+                <a href="https://wa.me/231774292286?text=Hello%20Sunshine%20Electrical%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." class="d-flex align-items-center justify-content-center"><i class="bi bi-whatsapp"></i></a>
                 <!--a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-linkedin"></i></a-->
               </div>
             </div>
@@ -424,7 +423,7 @@
             </ul>
           </div><!-- End footer links column-->
 
-          <div class="col-lg-2 col-md-3 footer-links">
+          <!--div class="col-lg-2 col-md-3 footer-links">
             <h4>Our Services</h4>
             <ul>
               <li><a href="services.html">Road Construction & Maintenance</a></li>
@@ -439,9 +438,9 @@
           <div class="col-lg-2 col-md-3 footer-links">
             <h4>Contact</h4>
             <ul>
-              <li><a href="#">+231 886 206 030</a></li>
-              <li><a href="mailto:beljocorplbr@gmail.com">beljocorplbr@gmail.com</a></li>
-              <li><a href="#">Monrovia, Liberia</a></li>
+              <li><a href="#">+231774292286</a></li>
+              <li><a href="mailto:sunshineelectricalcompamy1@gmail.com">sunshineelectricalcompamy1@gmail.com</a></li>
+              
             </ul>
           </div><!-- End footer links column-->
 
@@ -453,7 +452,7 @@
     <div class="footer-legal text-center position-relative">
       <div class="container">
         <div class="copyright">
-          &copy; Copyright <strong><span>Beljo Corporation</span></strong>.
+          &copy; Copyright <strong><span>Sunshine Electrical</span></strong>.
         </div>
         <div class="credits">
           <!-- All the links in the footer should remain intact. -->
@@ -497,13 +496,13 @@
     } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 
     const firebaseConfig = {
-      apiKey: "AIzaSyB2rCOzAyc4zt6QQvBRKfdGJ9nYGmdvZPg",
-      authDomain: "beljocorplbr-bed51.firebaseapp.com",
-      projectId: "beljocorplbr-bed51",
-      storageBucket: "beljocorplbr-bed51.firebasestorage.app",
-      messagingSenderId: "288721107111",
-      appId: "1:288721107111:web:554f08449e88096f930382",
-      measurementId: "G-749Y0118Q3"
+      apiKey: "AIzaSyAWiw8S7e7E2YbaMq271bVW07rC87tSNZg",
+      authDomain: "sunshine-electrical-company.firebaseapp.com",
+      projectId: "sunshine-electrical-company",
+      storageBucket: "sunshine-electrical-company.firebasestorage.app",
+      messagingSenderId: "508532407732",
+      appId: "1:508532407732:web:33e01b5848c7f661b3c6e1",
+      measurementId: "G-JJBCM9XKYE"
     };
 
     const app = initializeApp(firebaseConfig);
@@ -516,11 +515,12 @@
     }
 
     function getPlayableVideoUrl(url) {
-      if (!url || !url.includes("/video/upload/")) return url || "";
-      if (url.includes("/video/upload/f_auto,vc_auto/")) return url;
+      if (!url) return "";
+      if (!url.includes("/video/upload/")) return url;
+
       return url.replace(
         "/video/upload/",
-        "/video/upload/f_auto,vc_auto/"
+        "/video/upload/f_mp4,vc_h264/"
       );
     }
 
@@ -550,7 +550,7 @@
                      class="img-fluid"
                      controls
                      playsinline
-                     preload="auto"
+                     preload="metadata"
                      style="width:100%;height:100%;object-fit:cover">
               </video>
               <div class="portfolio-info">
@@ -640,7 +640,7 @@
     document.getElementById("clerk-login-link")?.addEventListener("click", async event => {
       event.preventDefault();
 
-      const uploadUrl = "https://beljocorplbr.com/upload.html";
+      const uploadUrl = "upload.html";
 
       try {
         for (let attempt = 0; attempt < 50 && !window.Clerk; attempt++) {
@@ -655,7 +655,7 @@
         await window.Clerk.load();
 
         if (window.Clerk.user) {
-          window.location.replace(uploadUrl);
+          window.location.assign(uploadUrl);
           return;
         }
 
@@ -667,9 +667,7 @@
             signUpForceRedirectUrl: uploadUrl
           });
         } else {
-          window.location.assign(
-            `https://beljocorplbr.com/sign-in?redirect_url=${encodeURIComponent(uploadUrl)}`
-          );
+          console.error("Clerk sign-in is unavailable.");
         }
       } catch (error) {
         console.error("Clerk sign-in failed:", error);
@@ -679,20 +677,10 @@
 
   <!-- Clerk authentication -->
   <script
-    defer
     crossorigin="anonymous"
-    data-clerk-publishable-key="pk_live_Y2xlcmsuYmVsam9jb3JwbGJyLmNvbSQ"
-    src="https://clerk.beljocorplbr.com/npm/@clerk/ui@latest/dist/ui.browser.js"
-    type="text/javascript">
-  </script>
-
-  <script
-    defer
-    crossorigin="anonymous"
-    data-clerk-publishable-key="pk_live_Y2xlcmsuYmVsam9jb3JwbGJyLmNvbSQ"
-    src="https://clerk.beljocorplbr.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js"
-    type="text/javascript">
-  </script>
+    data-clerk-publishable-key="pk_test_YW11c2luZy1nYW5uZXQtNDAyMC5jbGVyay5hY2NvdW50cy5kZXYk"
+    src="https://amusing-gannet-4020.clerk.accounts.dev/npm/@clerk/clerk-js@latest/dist/clerk.browser.js"
+    type="text/javascript"></script>
 </body>
 
 </html>

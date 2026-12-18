@@ -3,11 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Project Media Upload</title>
+  <title>Project Media Upload — Sunshine Electrical Company</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-  <!-- <link rel="stylesheet" href="assets/css/style.css"> -->
 
   <style>
     body { background: #f4f6f9; }
@@ -66,13 +65,6 @@
       border-radius: 50%;
       object-fit: cover;
     }
-    .navbar-action-badge {
-      position: absolute;
-      width: 7px;
-      height: 7px;
-      background: #dc3545;
-      border-radius: 50%;
-    }
     .notification-header, .notification-item, .notification-footer {
       display: flex;
       align-items: center;
@@ -101,19 +93,6 @@
     }
     .table-search-box { max-width: 300px; width: 100%; }
     .table-search-icon { margin-left: 12px; color: #8792a2; }
-    .media-preview {
-      width: 72px;
-      height: 52px;
-      border-radius: 6px;
-      object-fit: cover;
-      background: #eee;
-    }
-    .media-icon-preview {
-      display: grid;
-      place-items: center;
-      color: #6c757d;
-      font-size: 24px;
-    }
     .footer-custom {
       display: flex;
       justify-content: space-between;
@@ -137,77 +116,6 @@
 
 <body style="display:none">
   <div class="main-wrapper">
-    <!--header class="navbar-custom">
-      <div class="navbar-left">
-        <button class="btn-desktop-toggle d-none d-xl-flex align-items-center justify-content-center me-2" aria-label="Minimize Sidebar">
-          <i class="bi bi-chevron-bar-left"></i>
-        </button>
-
-        <button class="sidebar-toggle-btn me-2" aria-label="Toggle Navigation">
-          <i class="bi bi-list"></i>
-        </button>
-
-        <div class="dropdown">
-          <button class="btn-quick-action dropdown-toggle" type="button" data-bs-toggle="dropdown">
-            <i class="bi bi-plus-lg"></i> Create
-          </button>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#"><i class="bi bi-file-earmark-plus me-2"></i>New Project</a></li>
-            <li><a class="dropdown-item" href="#"><i class="bi bi-person-plus me-2"></i>New User</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#"><i class="bi bi-gear me-2"></i>Settings</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="navbar-search-wrapper">
-        <input type="search" class="navbar-search-input" placeholder="Search anything..." id="main-search">
-        <button class="navbar-search-btn" type="button" aria-label="Search">
-          <i class="bi bi-search"></i>
-        </button>
-      </div>
-
-      <div class="navbar-actions">
-        <button class="navbar-action-btn me-1" type="button" id="btn-fullscreen" aria-label="Toggle Fullscreen">
-          <i class="bi bi-arrows-fullscreen"></i>
-        </button>
-
-        <div class="dropdown">
-          <button class="navbar-action-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-label="Notifications">
-            <i class="bi bi-bell"></i>
-          </button>
-          <div class="dropdown-menu dropdown-menu-end dropdown-menu-notification p-0">
-            <div class="notification-header">
-              <h6 class="notification-title mb-0">Notifications</h6>
-              <button class="btn btn-sm btn-link" type="button">Mark all read</button>
-            </div>
-            <a href="#" class="notification-item">
-              <div class="notification-icon bg-success text-white"><i class="bi bi-cloud-check"></i></div>
-              <div class="notification-content">
-                <p class="notification-text">Project media is ready</p>
-                <span class="notification-time">Just now</span>
-              </div>
-            </a>
-            <a href="#" class="notification-footer">View all notifications</a>
-          </div>
-        </div>
-
-        <div class="dropdown ms-2">
-          <button class="navbar-profile-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
-            <img src="assets/images/avatar.png" alt="Administrator" class="navbar-profile-img"
-                 onerror="this.src='https://ui-avatars.com/api/?name=Administrator&background=0d6efd&color=fff'">
-            <span class="navbar-profile-name d-none d-md-inline">Administrator</span>
-          </button>
-          <ul class="dropdown-menu dropdown-menu-end">
-            <li><a class="dropdown-item" href="#"><i class="bi bi-person me-2"></i>My Account</a></li>
-            <li><a class="dropdown-item" href="#"><i class="bi bi-gear me-2"></i>Settings</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item text-danger" href="page-login.html"><i class="bi bi-box-arrow-right me-2"></i>Logout</a></li>
-          </ul>
-        </div>
-      </div>
-    </header-->
-
     <div id="index-header-slot"></div>
 
     <div class="page-header py-4 mb-4 border-bottom">
@@ -215,7 +123,7 @@
         <div class="row align-items-center">
           <div class="col-md-6">
             <h1 class="page-title mb-1">Project Table</h1>
-            <p class="page-subtitle mb-0">Photos &amp; Videos • Uploaded to the project page</p>
+            <p class="page-subtitle mb-0">Photos &amp; Videos • Uploaded to Sunshine Electrical projects</p>
           </div>
           <div class="col-md-6 text-md-end mt-3 mt-md-0">
             <div class="d-flex align-items-center justify-content-md-end gap-2 flex-wrap">
@@ -240,6 +148,45 @@
         </div>
       </div>
     </div>
+
+    <section class="container mb-4" aria-labelledby="workStatusHeading">
+      <div class="card">
+        <div class="card-body">
+          <h2 class="h5" id="workStatusHeading">Homepage Statistics</h2>
+          <p class="text-muted">Update the four statistics shown on the home page.</p>
+          <form id="workStatusForm">
+            <div class="row g-3">
+              <div class="col-md-3">
+                <label for="completedProjects" class="form-label">Completed Projects</label>
+                <input id="completedProjects" class="form-control" type="number"
+                       min="0" step="1" required>
+              </div>
+              <div class="col-md-3">
+                <label for="ongoingProjects" class="form-label">Ongoing Projects</label>
+                <input id="ongoingProjects" class="form-control" type="number"
+                       min="0" step="1" required>
+              </div>
+              <div class="col-md-3">
+                <label for="clientSatisfaction" class="form-label">Client Satisfaction (%)</label>
+                <input id="clientSatisfaction" class="form-control" type="number"
+                       min="0" max="100" step="1" required>
+              </div>
+              <div class="col-md-3">
+                <label for="teamMembers" class="form-label">Team Members</label>
+                <input id="teamMembers" class="form-control" type="number"
+                       min="0" step="1" required>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <button id="saveWorkStatusButton" class="btn btn-primary" type="submit">
+                Save Homepage Statistics
+              </button>
+              <span id="workStatusSaveMessage" class="text-muted" role="status"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
 
     <div class="modal fade" id="uploadProjectMediaModal" tabindex="-1" aria-labelledby="uploadProjectMediaModalLabel" aria-hidden="true">
       <div class="modal-dialog modal-dialog-centered">
@@ -353,12 +300,12 @@
 
     <footer class="footer-custom">
       <div class="footer-left">
-        <span class="footer-logo"><i class="bi bi-asterisk"></i> Beljo Corporation</span>
+        <span class="footer-logo"><i class="bi bi-lightning-charge-fill"></i> Sunshine Electrical Company</span>
       </div>
       <div class="footer-right">
         <ul class="footer-links">
-          <li><a href="#" class="footer-link">Overview</a></li>
-          <li><a href="project.html" class="footer-link">Projects</a></li>
+          <li><a href="index.html" class="footer-link">Overview</a></li>
+          <li><a href="projects.html" class="footer-link">Projects</a></li>
           <li><a href="#" class="footer-link">Status <span class="status-dot"></span></a></li>
         </ul>
       </div>
@@ -366,61 +313,62 @@
   </div>
 
   <script
-    defer
     crossorigin="anonymous"
-    data-clerk-publishable-key="pk_live_Y2xlcmsuYmVsam9jb3JwbGJyLmNvbSQ"
-    src="https://clerk.beljocorplbr.com/npm/@clerk/ui@latest/dist/ui.browser.js"
-    type="text/javascript">
-  </script>
-
-  <script
-    defer
-    crossorigin="anonymous"
-    data-clerk-publishable-key="pk_live_Y2xlcmsuYmVsam9jb3JwbGJyLmNvbSQ"
-    src="https://clerk.beljocorplbr.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js"
+    data-clerk-publishable-key="pk_test_YW11c2luZy1nYW5uZXQtNDAyMC5jbGVyay5hY2NvdW50cy5kZXYk"
+    src="https://amusing-gannet-4020.clerk.accounts.dev/npm/@clerk/clerk-js@latest/dist/clerk.browser.js"
     type="text/javascript">
   </script>
 
   <script>
+    const FALLBACK_REDIRECT = "projects.html";
+
+    async function waitForClerkInstance(timeoutMs = 5000) {
+      const publishableKey = document.querySelector(
+        "script[data-clerk-publishable-key]"
+      )?.dataset.clerkPublishableKey;
+      console.log("Active Clerk publishableKey:", publishableKey);
+
+      await new Promise((resolve, reject) => {
+        const startedAt = Date.now();
+        const check = () => {
+          if (window.Clerk) {
+            resolve();
+          } else if (Date.now() - startedAt >= timeoutMs) {
+            reject(new Error("Clerk failed to load"));
+          } else {
+            window.setTimeout(check, 100);
+          }
+        };
+        check();
+      });
+
+      await window.Clerk.load();
+      return window.Clerk;
+    }
+
     async function enforceClerkSession() {
       try {
-        await new Promise((resolve, reject) => {
-          const startedAt = Date.now();
-
-          const waitForClerk = () => {
-            if (window.Clerk) {
-              resolve();
-            } else if (Date.now() - startedAt >= 3000) {
-              reject(new Error("Clerk failed to load"));
-            } else {
-              window.setTimeout(waitForClerk, 100);
-            }
-          };
-
-          waitForClerk();
-        });
-
-        await window.Clerk.load();
-
-        if (!window.Clerk.user) {
-          window.location.replace("https://beljocorplbr.com/projects.html");
-          return;
+        const clerk = await waitForClerkInstance();
+        if (!clerk.user) {
+          window.location.replace(FALLBACK_REDIRECT);
+          return false;
         }
-
         document.body.style.display = "";
+        return true;
       } catch (error) {
         console.error("Clerk session check failed:", error);
-        window.location.replace("https://beljocorplbr.com/projects.html");
+        window.location.replace(FALLBACK_REDIRECT);
+        return false;
       }
     }
 
-    enforceClerkSession();
+    window.__clerkReadyPromise = enforceClerkSession();
   </script>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
     import {
       getFirestore,
       collection,
@@ -431,65 +379,37 @@
       onSnapshot,
       query,
       orderBy,
-      serverTimestamp
-    } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+      serverTimestamp,
+      setDoc
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
     const firebaseConfig = {
-      apiKey: "AIzaSyB2rCOzAyc4zt6QQvBRKfdGJ9nYGmdvZPg",
-      authDomain: "beljocorplbr-bed51.firebaseapp.com",
-      projectId: "beljocorplbr-bed51",
-      storageBucket: "beljocorplbr-bed51.firebasestorage.app",
-      messagingSenderId: "288721107111",
-      appId: "1:288721107111:web:554f08449e88096f930382",
-      measurementId: "G-749Y0118Q3"
+      apiKey: "AIzaSyAWiw8S7e7E2YbaMq271bVW07rC87tSNZg",
+      authDomain: "sunshine-electrical-company.firebaseapp.com",
+      projectId: "sunshine-electrical-company",
+      storageBucket: "sunshine-electrical-company.firebasestorage.app",
+      messagingSenderId: "508532407732",
+      appId: "1:508532407732:web:33e01b5848c7f661b3c6e1",
+      measurementId: "G-JJBCM9XKYE"
     };
 
-    const CLOUDINARY_CLOUD_NAME = "pypeb1m9";
-    const CLOUDINARY_UPLOAD_PRESET = "adosa9kb";
+    const CLOUDINARY_CLOUD_NAME = "gqa0txdo";
+    const CLOUDINARY_UPLOAD_PRESET = "ed1jfdnx";
 
     const app = initializeApp(firebaseConfig);
     const db = getFirestore(app);
     const projectsRef = collection(db, "projects");
+    const siteStatsRef = doc(db, "siteStats", "summary");
 
     const uploadForm = document.getElementById("uploadMediaForm");
     const uploadInput = document.getElementById("projectMediaInput");
     const tableBody = document.getElementById("projectMediaTableBody");
     const uploadError = document.getElementById("uploadError");
 
+    const workStatusForm = document.getElementById("workStatusForm");
+    const workStatusSaveMessage = document.getElementById("workStatusSaveMessage");
+
     let projectsCache = [];
-
-    async function requireClerkAdmin() {
-      try {
-        await new Promise((resolve, reject) => {
-          const startedAt = Date.now();
-
-          const waitForClerk = () => {
-            if (window.Clerk) {
-              resolve();
-            } else if (Date.now() - startedAt >= 3000) {
-              reject(new Error("Clerk failed to load"));
-            } else {
-              window.setTimeout(waitForClerk, 100);
-            }
-          };
-
-          waitForClerk();
-        });
-
-        await window.Clerk.load();
-
-        if (!window.Clerk.user) {
-          window.location.replace("https://beljocorplbr.com/projects.html");
-          return false;
-        }
-
-        return true;
-      } catch (error) {
-        console.error("Clerk authentication check failed:", error);
-        window.location.replace("https://beljocorplbr.com/projects.html");
-        return false;
-      }
-    }
 
     function escapeHtml(value) {
       const element = document.createElement("span");
@@ -594,7 +514,7 @@
           mediaUrl: uploaded.mediaUrl,
           publicId: uploaded.publicId,
           type: uploaded.mediaType,
-          uploadedBy: window.Clerk.user?.primaryEmailAddress?.emailAddress || "Admin",
+          uploadedBy: window.Clerk?.user?.primaryEmailAddress?.emailAddress || "Admin",
           createdAt: serverTimestamp(),
           updatedAt: serverTimestamp()
         });
@@ -690,7 +610,7 @@
       }
     });
 
-    const authenticated = await requireClerkAdmin();
+    const authenticated = await window.__clerkReadyPromise;
     if (authenticated) {
       onSnapshot(
         query(projectsRef, orderBy("createdAt", "desc")),
@@ -703,32 +623,54 @@
         },
         error => console.error("Firestore listener failed:", error)
       );
+
+      onSnapshot(
+        siteStatsRef,
+        snapshot => {
+          if (!snapshot.exists()) return;
+
+          const stats = snapshot.data();
+          document.getElementById("completedProjects").value = stats.completedProjects ?? 0;
+          document.getElementById("ongoingProjects").value = stats.ongoingProjects ?? 0;
+          document.getElementById("clientSatisfaction").value = stats.clientSatisfaction ?? 0;
+          document.getElementById("teamMembers").value = stats.teamMembers ?? 0;
+        },
+        error => console.error("Homepage statistics listener failed:", error)
+      );
     }
+
+    workStatusForm.addEventListener("submit", async event => {
+      event.preventDefault();
+
+      const saveButton = document.getElementById("saveWorkStatusButton");
+      saveButton.disabled = true;
+      workStatusSaveMessage.textContent = "Saving…";
+
+      try {
+        await setDoc(siteStatsRef, {
+          completedProjects: Number(document.getElementById("completedProjects").value),
+          ongoingProjects: Number(document.getElementById("ongoingProjects").value),
+          clientSatisfaction: Number(document.getElementById("clientSatisfaction").value),
+          teamMembers: Number(document.getElementById("teamMembers").value),
+          updatedAt: serverTimestamp()
+        });
+
+        workStatusSaveMessage.textContent = "Homepage statistics saved.";
+      } catch (error) {
+        console.error("Could not save homepage statistics:", error);
+        workStatusSaveMessage.textContent = "Save failed. Please try again.";
+      } finally {
+        saveButton.disabled = false;
+      }
+    });
   </script>
 
   <script>
     async function signOutAdmin() {
       try {
-        await new Promise((resolve, reject) => {
-          const startedAt = Date.now();
-
-          const waitForClerk = () => {
-            if (window.Clerk) {
-              resolve();
-            } else if (Date.now() - startedAt >= 3000) {
-              reject(new Error("Clerk failed to load"));
-            } else {
-              window.setTimeout(waitForClerk, 100);
-            }
-          };
-
-          waitForClerk();
-        });
-
-        await window.Clerk.load();
-        await window.Clerk.signOut();
-
-        window.location.replace("https://beljocorplbr.com/projects.html");
+        const clerk = await waitForClerkInstance();
+        await clerk.signOut();
+        window.location.replace("projects.html");
       } catch (error) {
         console.error("Sign out failed:", error);
       }

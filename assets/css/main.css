@@ -264,6 +264,13 @@ section {
   right: 0;
 }
 
+#header .logo img {
+      width: 70px;
+      height: 100px;
+      border-radius: 30%;
+      object-fit: cover;
+}
+
 .header .logo img {
   max-height: 40px;
   margin-right: 6px;

@@ -640,7 +640,7 @@
     document.getElementById("clerk-login-link")?.addEventListener("click", async event => {
       event.preventDefault();
 
-      const uploadUrl = "upload.html";
+      const uploadUrl = new URL("./upload.html", window.location.href).toString();
 
       try {
         for (let attempt = 0; attempt < 50 && !window.Clerk; attempt++) {
@@ -660,9 +660,16 @@
         }
 
         if (typeof window.Clerk.redirectToSignIn === "function") {
-          window.Clerk.redirectToSignIn({ redirectUrl: uploadUrl });
+          window.Clerk.redirectToSignIn({
+            redirectUrl: uploadUrl,
+            fallbackRedirectUrl: uploadUrl,
+            forceRedirectUrl: uploadUrl
+          });
         } else if (typeof window.Clerk.openSignIn === "function") {
           window.Clerk.openSignIn({
+            redirectUrl: uploadUrl,
+            afterSignInUrl: uploadUrl,
+            fallbackRedirectUrl: uploadUrl,
             forceRedirectUrl: uploadUrl,
             signUpForceRedirectUrl: uploadUrl
           });
